@@ -1,0 +1,1 @@
+"""Dream analyzer application package."""
